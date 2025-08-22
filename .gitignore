@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+backend/outputs/*
+frontend/assets/*.png
+*.DS_Store
+.env

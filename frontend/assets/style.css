@@ -1,0 +1,11 @@
+/* Custom Streamlit Styles */
+body {
+  background: #eff9ff;
+}
+.stButton button {
+  background-color: #3399ff;
+  color: white;
+}
+h1 {
+  color: #1955a6;
+}
